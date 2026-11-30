@@ -91,18 +91,6 @@ Backend architect | Frontend enthusiast | Security nerd
 
 ---
  
-## 💡 What I'm Into
- 
-```typescript
-const interests = {
-  work: ['backend development', 'full-stack projects', 'security'],
-  learning: ['cybersecurity', 'system design', 'algorithms'],
-  hobbies: ['anime (obviously)', 'CTF challenges', 'open source'],
-  coffee: '☕☕☕',
-  status: 'always debugging something'
-};
-```
- 
 ---
  
 ## 📈 Current Status
