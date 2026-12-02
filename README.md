@@ -34,7 +34,6 @@ Backend architect | Frontend enthusiast | Security nerd
 - Forever improving, forever debugging
 - Asuka > Ray (lol)
 ```
- 
 ---
  
 ## 🛠️ Tech Stack
