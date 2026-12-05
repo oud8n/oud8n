@@ -95,7 +95,7 @@ Backend architect | Frontend enthusiast | Security nerd
  
 🟢 **OPEN TO OPPORTUNITIES**
  
-Rn I'm looking for: backend & full-stack roles | Cybersecurity prod/projects | different challenges | new friends also
+Rn I'm looking for: backend & full-stack roles | Cybersecurity prod/projects | different challenges | new friends   
 
 
  *U can also write me an email with ur offer and visit my homepage to find out some more information about me* - https://oud8n.github.io/ouden.dev/
@@ -105,8 +105,8 @@ Rn I'm looking for: backend & full-stack roles | Cybersecurity prod/projects | d
 ---
 ```
                        ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-                       ┃  Made with ❤️ and way 2 much ☕    ┃
-                       ┃      Last updated: 2026            ┃
+                       ┃    Made with ❤️ and way 2 much ☕  ┃
+                       ┃        Last updated: 2026          ┃
                        ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
                              ⠀⠀  ⠓⢄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    
                            ⠀⠀⠀⠀⠀⢸⠀⠀⠑⢤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    
