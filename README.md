@@ -1,7 +1,7 @@
 # Hello! 👋 I'm ouden!
  
  
-## 💻 Fullstack Developer | 🔐 Cybersecurity Nerd | 🎯 Junior QA
+## 💻 Fullstack Engineer | 🔐 Cybersecurity Nerd | 🎯 Junior QA
 
 
 ![Profile views](https://komarev.com/ghpvc/?username=skipydev&color=FF6B9D&style=flat-square&label=)
